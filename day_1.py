@@ -8,7 +8,7 @@ def multiply(a, b):
 
 
 def main():
-    with open("day/1.txt") as f:
+    with open("data/1.txt") as f:
         lines = f.readlines()
         numbers = [int(x.strip()) for x in lines[:-1]]
         numbers_frequency = Counter(numbers)

@@ -15,7 +15,7 @@ def find_path_distance(path) -> int:
 
 
 def main():
-    with open("day/2.txt") as f:
+    with open("data/2.txt") as f:
         path = f.readlines()[0].strip()
     print(find_path_distance(path))
     frequencies = Counter(path)
